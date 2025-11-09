@@ -1,0 +1,5 @@
+
+.section-transparente {
+  background-color: rgba(207, 207, 222, 0.2); /* blanco con 70% opacidad */
+  backdrop-filter: blur(5px); /* opcional: agrega efecto difuminado */
+}
