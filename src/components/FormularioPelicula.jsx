@@ -1,11 +1,12 @@
 
 import { Form, Button } from 'react-bootstrap';
+import GrillaPeliculas from './GrillaPeliculas';
 
 const FormularioPelicula = () => {
     return (
-        <section className="container section-transparente">
-            <h2 className='text-light text-center py-3'>Alta Película 🎞️</h2>
-            <Form>
+        <section>
+            <Form className="container section-transparente">
+                <h2 className='text-light text-center py-3'>Alta Película 🎞️</h2>
                 <Form.Group className="mb-3" controlId="exampleForm.Controlnombre">
                     <Form.Label className='text-light'>Nombre Película:</Form.Label>
                     <Form.Control type="text" placeholder="Ej: El Padrino" />
@@ -28,6 +29,8 @@ const FormularioPelicula = () => {
                     <Button variant="primary" type='submit' className='mb-3'>Guardar</Button>
                 </Form.Group>
             </Form>
+            <GrillaPeliculas></GrillaPeliculas>
+            
         </section>
     );
 };
